@@ -40,16 +40,24 @@ jobs:
           distribution: temurin
           java-version: "17"
 
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
-
+      # GitHub's ubuntu runners ship an Android SDK at $ANDROID_HOME
+      # (/usr/local/lib/android/sdk) with sdkmanager in cmdline-tools, so
+      # no setup action is needed — just wire up env/PATH and licenses.
       # Phone pins compileSdk 35 + buildToolsVersion 35.0.0 (app/build.gradle.kts).
       # TV uses compileSdk/targetSdk 37 (tv/gradle/libs.versions.toml) and
       # AGP 9.2.1's default build-tools (36.0.0). Install all of it.
-      - name: Install SDK platforms and build-tools
+      - name: Set up Android SDK
         run: |
-          sdkmanager "platforms;android-35" "platforms;android-37" \
-                     "build-tools;35.0.0" "build-tools;36.0.0"
+          export ANDROID_HOME=/usr/local/lib/android/sdk
+          export ANDROID_SDK_ROOT="$ANDROID_HOME"
+          echo "ANDROID_HOME=$ANDROID_HOME" >> "$GITHUB_ENV"
+          echo "ANDROID_SDK_ROOT=$ANDROID_SDK_ROOT" >> "$GITHUB_ENV"
+          echo "$ANDROID_HOME/cmdline-tools/latest/bin" >> "$GITHUB_PATH"
+          echo "$ANDROID_HOME/platform-tools" >> "$GITHUB_PATH"
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --sdk_root="$ANDROID_HOME" --licenses > /dev/null || true
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --sdk_root="$ANDROID_HOME" \
+            "platforms;android-35" "platforms;android-37" \
+            "build-tools;35.0.0" "build-tools;36.0.0"
 
       # Phone signing needs the keystore as a file on disk.
       - name: Decode keystore (for the phone build)
