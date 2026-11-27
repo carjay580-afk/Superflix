@@ -1,0 +1,103 @@
+# Superflix CI build — TV (tv/, Wholphin base) + phone (repo root, PulseStream base).
+#
+# Install path in the repo: .github/workflows/workflow.yml
+# (copy this file there before pushing; see runbook.md step 2).
+#
+# Signing model, taken from the projects' own build files — do not "fix":
+#  * TV (tv/app/build.gradle.kts): signing activates only when env CI=true
+#    AND KEY_ALIAS is non-blank. The build itself Base64-decodes the
+#    SIGNING_KEY env var into tv/app/ci.keystore. So CI passes the keystore
+#    as an env var; there is nothing to decode for TV here.
+#  * Phone (app/build.gradle.kts): signing config "plavioOwner" is created
+#    only when gradle property PLAVIO_SIGNING_STORE (a file path) is set,
+#    together with PLAVIO_SIGNING_STORE_PASSWORD / PLAVIO_SIGNING_KEY_ALIAS /
+#    PLAVIO_SIGNING_KEY_PASSWORD. So CI decodes the keystore to a file and
+#    passes all four -P properties on the one gradle invocation.
+#
+# Required repo secrets:
+#   SUPERFLIX_KEYSTORE_B64   base64 (single line) of superflix.keystore
+#   SUPERFLIX_KEY_PASSWORD   key password   (superflix2026)
+#   SUPERFLIX_STORE_PASSWORD store password (superflix2026)
+# Key alias is not secret: "superflix".
+
+name: Build Superflix
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+
+      # Phone pins compileSdk 35 + buildToolsVersion 35.0.0 (app/build.gradle.kts).
+      # TV uses compileSdk/targetSdk 37 (tv/gradle/libs.versions.toml) and
+      # AGP 9.2.1's default build-tools (36.0.0). Install all of it.
+      - name: Install SDK platforms and build-tools
+        run: |
+          sdkmanager "platforms;android-35" "platforms;android-37" \
+                     "build-tools;35.0.0" "build-tools;36.0.0"
+
+      # Phone signing needs the keystore as a file on disk.
+      - name: Decode keystore (for the phone build)
+        env:
+          SUPERFLIX_KEYSTORE_B64: ${{ secrets.SUPERFLIX_KEYSTORE_B64 }}
+        run: |
+          echo "$SUPERFLIX_KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/superflix.keystore"
+          ls -la "$RUNNER_TEMP/superflix.keystore"
+
+      # TV: Gradle 9.6.1 wrapper lives in tv/. The build decodes SIGNING_KEY
+      # itself and writes tv/app/ci.keystore. CI=true is set by GitHub
+      # Actions automatically; it is repeated here so the gate is explicit.
+      - name: Build TV app (assembleFiretvRelease)
+        working-directory: tv
+        env:
+          CI: "true"
+          SIGNING_KEY: ${{ secrets.SUPERFLIX_KEYSTORE_B64 }}
+          KEY_ALIAS: superflix
+          KEY_PASSWORD: ${{ secrets.SUPERFLIX_KEY_PASSWORD }}
+          KEY_STORE_PASSWORD: ${{ secrets.SUPERFLIX_STORE_PASSWORD }}
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleFiretvRelease --no-daemon --console=plain
+
+      # Phone: Gradle 8.10.2 wrapper at the repo root. All four signing
+      # properties go on this single invocation.
+      - name: Build phone app (assembleMobileRelease)
+        env:
+          PHONE_STORE: ${{ runner.temp }}/superflix.keystore
+          PHONE_STORE_PW: ${{ secrets.SUPERFLIX_STORE_PASSWORD }}
+          PHONE_KEY_PW: ${{ secrets.SUPERFLIX_KEY_PASSWORD }}
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleMobileRelease --no-daemon --console=plain \
+            -PPLAVIO_SIGNING_STORE="$PHONE_STORE" \
+            -PPLAVIO_SIGNING_STORE_PASSWORD="$PHONE_STORE_PW" \
+            -PPLAVIO_SIGNING_KEY_ALIAS=superflix \
+            -PPLAVIO_SIGNING_KEY_PASSWORD="$PHONE_KEY_PW"
+
+      # TV emits ABI splits + a universal APK under
+      # tv/app/build/outputs/apk/firetv/release/ (names like
+      # PlavioTV-firetv-release-0.3.25-59-arm64-v8a.apk).
+      # Phone emits app/build/outputs/apk/mobile/release/app-mobile-release.apk.
+      - name: Upload APKs
+        uses: actions/upload-artifact@v4
+        with:
+          name: superflix-apks
+          if-no-files-found: error
+          path: |
+            tv/app/build/outputs/apk/firetv/release/*.apk
+            app/build/outputs/apk/mobile/release/*.apk

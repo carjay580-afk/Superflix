@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <external-path name="external_files" path="Download"/>
+    <!-- Plavio TV's own update downloads (v0.3.0): the updater writes
+         into its private cache dir — no storage permission involved —
+         and serves the APK to the system installer from there. -->
+    <cache-path name="plavio_updates" path="plavio-updates/"/>
+</paths>

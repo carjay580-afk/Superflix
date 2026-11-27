@@ -1,0 +1,1528 @@
+<resources>
+    <!-- APP NAME (single rename point): the app's display name / launcher
+         label lives here. To rename the app, change app_name and
+         app_name_long below (and applicationId in app/build.gradle.kts). -->
+    <string name="app_name" translatable="false">Superflix</string>
+    <string name="app_name_long" translatable="false">Superflix</string>
+
+    <string name="plavio_addons_intro">Superflix plays movies, shows and live TV from addons. Add an addon by its URL to get started.</string>
+    <string name="plavio_addons_heading">Addons</string>
+    <string name="plavio_addons_url_hint">Addon URL, e.g. https://example.com/manifest.json</string>
+    <string name="plavio_addons_add">Add addon</string>
+    <string name="plavio_addons_adding">Adding addon…</string>
+    <string name="plavio_addons_added">Added %1$s</string>
+    <string name="plavio_addons_add_failed">Couldn\'t add that addon. Check the URL and your connection, then try again.</string>
+    <string name="plavio_addons_empty">No addons installed yet.</string>
+    <string name="plavio_addons_count">%1$d installed · streams and catalogs come from these</string>
+    <string name="plavio_addons_working">Working</string>
+    <string name="plavio_addons_manage_phone">Manage from phone</string>
+    <string name="plavio_addons_changes_title">Changes to review</string>
+    <string name="plavio_addons_change_added">Added</string>
+    <string name="plavio_addons_change_removed">Removed</string>
+    <string name="plavio_addons_change_undo">Undo</string>
+    <string name="plavio_addons_changes_keep">Keep all</string>
+    <string name="plavio_addons_changes_sub">Undo removes an added addon again; a removed addon comes back from its saved link.</string>
+    <string name="plavio_phone_title">Manage from phone</string>
+    <string name="plavio_phone_instructions">1. Point your phone camera at the code\n2. Open the page it offers\n3. Paste addon manifest URL(s) and send\n4. They appear on this TV — no typing with the remote</string>
+    <string name="plavio_phone_or_type">Or type on your phone:</string>
+    <string name="plavio_phone_code">Pairing code: %1$s</string>
+    <string name="plavio_phone_waiting">Waiting for your phone…</string>
+    <string name="plavio_phone_close">Close</string>
+    <string name="plavio_phone_starting">Starting…</string>
+    <string name="plavio_addons_off">Off</string>
+    <string name="plavio_streams_instant_play">Instant play</string>
+    <string name="plavio_streams_cached_on">Cached on %1$s · plays right away</string>
+    <string name="plavio_cached_tag">%1$s Cached</string>
+    <string name="plavio_detail_more_info">More Info</string>
+    <string name="plavio_addons_enabled">Enabled</string>
+    <string name="plavio_addons_remove">Remove</string>
+    <!-- v0.3.21 redesign: addons card words -->
+    <string name="plavio_addons_installed_count">%1$d installed</string>
+    <string name="plavio_addons_configure">Configure</string>
+    <string name="plavio_addons_configure_failed">Could not open the configure page on this TV.</string>
+    <string name="plavio_addons_disable">Disable</string>
+    <string name="plavio_addons_enable">Enable</string>
+    <string name="plavio_addons_enabled_label">Enabled</string>
+    <string name="plavio_addons_disabled_label">Disabled</string>
+    <string name="plavio_addons_builtin">Built-in</string>
+    <string name="plavio_addons_remove_title">Remove %1$s?</string>
+    <string name="plavio_addons_remove_text">The addon will be removed from this TV. You can add it again anytime.</string>
+    <string name="plavio_addons_refresh">Refresh</string>
+    <string name="plavio_addons_refreshing">Refreshing…</string>
+    <string name="plavio_addons_preinstalled">Pre-installed</string>
+    <!-- v0.3.16 design round (Sample B): addons grouping + tray search -->
+    <string name="plavio_addons_sub">Everything in one place — installed, bundled and your own.</string>
+    <string name="plavio_addons_group_installed">Installed</string>
+    <string name="plavio_addons_group_bundled_off">Bundled · Off</string>
+    <string name="plavio_addons_group_add">Add your own</string>
+    <string name="plavio_addons_default_catalog">Default catalog</string>
+    <string name="plavio_addons_default_catalog_sub">The addon whose catalogs and details the app treats as the default source.</string>
+    <string name="plavio_addons_active">Active</string>
+    <string name="plavio_addons_url_placeholder">Paste addon URL…</string>
+    <string name="plavio_addons_tap_to_edit">Tap OK to type the addon URL</string>
+    <string name="plavio_field_tap_to_edit">Tap OK to edit</string>
+    <string name="plavio_addons_syncing">Syncing addons from your account…</string>
+    <string name="plavio_addons_not_signed_in">Sign in from the tray\'s Account first, then sync.</string>
+    <string name="plavio_nav_search">Search</string>
+    <string name="plavio_player_download_started">Download started — find it in Downloads.</string>
+    <string name="plavio_player_download_dash">DASH streams can\'t be downloaded.</string>
+    <string name="wholphin_credit">Superflix is based on Wholphin by damontecres (github.com/damontecres/Wholphin), licensed under the GNU General Public License v2.0.</string>
+
+    <string name="plavio_home_manage_addons">Manage addons</string>
+    <string name="plavio_home_loading">Loading catalogs…</string>
+    <string name="plavio_home_retry">Try again</string>
+    <string name="plavio_home_no_addons_title">No addons yet</string>
+    <string name="plavio_home_no_addons_text">Superflix plays movies and shows from addons. Add one to start watching.</string>
+    <string name="plavio_home_add_addon">Add an addon</string>
+    <string name="plavio_home_no_catalogs">No catalogs are available. Make sure at least one addon is installed and enabled.</string>
+    <string name="plavio_home_load_failed">Couldn\'t load any catalogs. Check your connection and try again.</string>
+    <string name="plavio_detail_watch">Watch Now</string>
+    <string name="plavio_details">Details</string>
+    <string name="plavio_detail_season">Season %1$d</string>
+    <string name="plavio_detail_episode">E%1$d</string>
+    <string name="plavio_detail_no_episodes">No episodes are listed for this title.</string>
+    <string name="plavio_detail_unavailable">Details aren\'t available for this title.</string>
+    <string name="plavio_detail_loading">Loading…</string>
+    <string name="plavio_streams_heading">Choose a stream</string>
+    <string name="plavio_streams_loading">Finding streams…</string>
+    <string name="plavio_streams_none">No streams were found for this title.</string>
+    <string name="plavio_streams_resume_from">Resume from %1$s</string>
+    <string name="plavio_player_error">Couldn\'t play this source</string>
+    <string name="plavio_player_browse_sources">Browse all sources</string>
+    <string name="plavio_player_resume_playback">Resume playback</string>
+    <string name="plavio_player_resume_question">Resume \"%1$s\" from %2$s?</string>
+    <string name="plavio_player_loading_subtitles">Loading subtitles…</string>
+    <string name="plavio_player_subtitle_failed">Couldn\'t load this subtitle</string>
+    <string name="plavio_player_on_air">On air</string>
+    <string name="plavio_player_buffering">Buffering…</string>
+    <string name="plavio_player_switching">Switching…</string>
+    <string name="plavio_player_sleep_in">Sleep · %1$s</string>
+    <string name="plavio_player_all">All</string>
+    <string name="plavio_player_sources_count">%1$d sources</string>
+    <string name="plavio_player_specials">Specials</string>
+    <string name="plavio_sub_count_available">%1$d subtitles available</string>
+    <string name="plavio_sub_font">Font</string>
+    <string name="plavio_sub_font_system">System</string>
+    <string name="plavio_sub_font_sans">Sans</string>
+    <string name="plavio_sub_font_serif">Serif</string>
+    <string name="plavio_sub_font_mono">Mono</string>
+    <string name="plavio_sub_size_small">Small</string>
+    <string name="plavio_sub_size_medium">Medium</string>
+    <string name="plavio_sub_size_large">Large</string>
+    <string name="plavio_sub_size_xl">Extra large</string>
+    <string name="plavio_sub_bottom">Bottom</string>
+    <string name="plavio_sub_files">Files</string>
+    <string name="plavio_sub_bg_opacity">Background opacity</string>
+    <string name="plavio_sub_bg_color">Background colour</string>
+    <string name="plavio_sub_raised">Raised %1$d%%</string>
+    <string name="plavio_next_episode_in">Next episode in %1$ds — %2$s</string>
+    <string name="plavio_player_aspect_fit">Fit</string>
+    <string name="plavio_player_aspect_fill">Fill</string>
+    <string name="plavio_player_aspect_zoom">Zoom</string>
+    <string name="plavio_home_search">Search</string>
+    <string name="plavio_home_continue_watching">Continue Watching</string>
+    <string name="plavio_home_time_left">%1$s left</string>
+    <string name="plavio_search_heading">Search</string>
+    <string name="plavio_search_hint">Movie or show title</string>
+    <string name="plavio_search_action">Search</string>
+    <string name="plavio_search_voice">Voice search</string>
+    <string name="plavio_search_voice_prompt">Speak now</string>
+    <string name="plavio_search_idle">Search your addons for movies and shows.</string>
+    <string name="plavio_search_discover">Discover</string>
+    <string name="plavio_search_searching">Searching…</string>
+    <string name="plavio_search_no_results">No results for \"%1$s\".</string>
+    <string name="plavio_search_no_addons">None of your enabled addons support search. Enable more addons in Manage addons.</string>
+
+    <string name="about">About</string>
+    <string name="active_recordings">Active Recordings</string>
+    <string name="add_favorite">Favorite</string>
+    <string name="add_server">Add Server</string>
+    <string name="add_user">Add User</string>
+    <string name="audio">Audio</string>
+    <string name="birthplace">Birthplace</string>
+    <string name="bitrate">Bitrate</string>
+    <string name="born">Born</string>
+    <string name="cancel_recording">Cancel Recording</string>
+    <string name="cancel_series_recording">Cancel Series Recording</string>
+    <string name="cancel">Cancel</string>
+    <string name="chapters">Chapters</string>
+    <string name="choose_stream">Choose %1$s</string>
+    <string name="clear_image_cache">Clear image cache</string>
+    <string name="collection">Collection</string>
+    <string name="collections">Collections</string>
+    <string name="commercial">Commercial</string>
+    <string name="community_rating">Community Rating</string>
+    <string name="compose_error_message_title">An error occurred! Press the button to send logs to your server.</string>
+    <string name="confirm">Confirm</string>
+    <string name="continue_watching">Continue watching</string>
+    <string name="critic_rating">Critic Rating</string>
+    <string name="decimal_seconds">%.2f seconds</string>
+    <string name="duration_hours_minutes_seconds">%1$dh %2$dm %3$ds</string>
+    <string name="duration_hours_minutes">%1$dh %2$dm</string>
+    <string name="duration_hours_seconds">%1$dh %2$ds</string>
+    <string name="duration_minutes_seconds">%1$dm %2$ds</string>
+    <string name="duration_hours">%1$dh</string>
+    <string name="duration_minutes">%1$dm</string>
+    <string name="duration_seconds">%1$ds</string>
+    <string name="default_track">Default</string>
+    <string name="delete">Delete</string>
+    <string name="died">Died</string>
+    <string name="directed_by">Directed by %1$s</string>
+    <string name="director">Director</string>
+    <string name="disabled">Disabled</string>
+    <string name="discovered_servers">Discovered Servers</string>
+    <string name="download_and_update"><![CDATA[Download & Update]]></string>
+    <string name="downloading">Downloading…</string>
+    <string name="enabled">Enabled</string>
+    <string name="ends_at">Ends at %1$s</string>
+    <string name="enter_server_url">Enter Server IP or URL</string>
+    <string name="enter_server_address">Enter server address</string>
+    <string name="episodes">Episodes</string>
+    <string name="error_loading_collection">Error loading collection %1$s</string>
+    <string name="external_track">External</string>
+    <string name="favorites">Favorites</string>
+    <string name="file_size">Size</string>
+    <string name="forced_track">Forced</string>
+    <string name="genres">Genres</string>
+    <string name="go_to_series">Go to series</string>
+    <string name="go_to">Go To</string>
+    <string name="hide_controller_timeout">Hide playback controls</string>
+    <string name="hide_debug_info">Hide debug info</string>
+    <string name="hide">Hide</string>
+    <string name="home">Home</string>
+    <string name="immediate">Immediate</string>
+    <string name="intro">Intro</string>
+    <string name="jump_letters">#ABCDEFGHIJKLMNOPQRSTUVWXYZ</string>
+    <string name="library">Library</string>
+    <string name="license_info">License information</string>
+    <string name="live_tv">Live TV</string>
+    <string name="loading">Loading…</string>
+    <string name="mark_entire_series_as_played">Mark entire series as played?</string>
+    <string name="mark_entire_series_as_unplayed">Mark entire series as unplayed?</string>
+    <string name="mark_unwatched">Mark as unwatched</string>
+    <string name="mark_watched">Mark as watched</string>
+    <string name="max_bitrate">Max bitrate</string>
+    <string name="more_like_this">More like this</string>
+    <string name="more">More</string>
+    <string name="movies_title">Movies</string>
+    <string name="name">Name</string>
+    <string name="next_up">Next Up</string>
+    <string name="no_data">No data</string>
+    <string name="no_results">No results</string>
+    <string name="no_servers_found">No servers found</string>
+    <string name="no_scheduled_recordings">No scheduled recordings</string>
+    <string name="no_update_available">No update available</string>
+    <string name="none">None</string>
+    <string name="only_forced_subtitles">Only Forced Subtitles</string>
+    <string name="outro">Outro</string>
+    <string name="path">Path</string>
+    <string name="people_title">People</string>
+    <string name="play_count">Play Count</string>
+    <string name="play_from_here">Play from here</string>
+    <string name="play">Play</string>
+    <string name="playback_debug_info">Show playback debug info</string>
+    <string name="playback_speed">Playback Speed</string>
+    <string name="playback">Playback</string>
+    <string name="playlist">Playlist</string>
+    <string name="playlists">Playlists</string>
+    <string name="preview">Preview</string>
+    <string name="profile_specific_settings">User Profile Settings</string>
+    <string name="profile_specific_settings_from_server">User profile settings from server</string>
+    <string name="queue">Queue</string>
+    <string name="recap">Recap</string>
+    <string name="recently_added_in">Recently added in %1$s</string>
+    <string name="recently_added">Recently added</string>
+    <string name="recently_recorded">Recently Recorded</string>
+    <string name="recently_released">Recently Released</string>
+    <string name="recommended">Recommended</string>
+    <string name="record_program">Record Program</string>
+    <string name="record_series">Record Series</string>
+    <string name="remove_favorite">Unfavorite</string>
+    <string name="restart">Restart</string>
+    <string name="resume">Resume</string>
+    <string name="save">Save</string>
+    <string name="search_and_download"><![CDATA[Search & Download]]></string>
+    <string name="search">Search</string>
+    <string name="searching">Searching…</string>
+    <string name="voice_search">Voice search</string>
+    <string name="voice_starting">Starting</string>
+    <string name="voice_search_prompt">Speak to search</string>
+    <string name="processing">Processing</string>
+    <string name="press_back_to_cancel">Press back to cancel</string>
+    <string name="voice_error_audio">Audio recording error</string>
+    <string name="voice_error_client">Voice recognition error</string>
+    <string name="voice_error_permissions">Microphone permission required</string>
+    <string name="voice_error_network">Network error</string>
+    <string name="voice_error_network_timeout">Network timeout</string>
+    <string name="voice_error_no_match">No speech recognized</string>
+    <string name="voice_error_busy">Voice recognition busy</string>
+    <string name="voice_error_server">Server error</string>
+    <string name="voice_error_speech_timeout">No speech detected</string>
+    <string name="voice_error_unknown">Unknown error</string>
+    <string name="voice_error_start_failed">Failed to start voice recognition</string>
+    <string name="voice_error_timeout">Voice recognition timed out</string>
+    <string name="retry">Retry</string>
+    <string name="select_server">Select Server</string>
+    <string name="select_user">Select User</string>
+    <string name="show_debug_info">Show debug info</string>
+    <string name="show_next_up_when">Show next up</string>
+    <string name="show">Show</string>
+    <string name="shuffle">Shuffle</string>
+    <string name="skip">Skip</string>
+    <string name="sort_by_date_added">Date Added</string>
+    <string name="sort_by_date_episode_added">Date Episode Added</string>
+    <string name="sort_by_date_played">Date Played</string>
+    <string name="sort_by_date_released">Date Released</string>
+    <string name="sort_by_name">Name</string>
+    <string name="sort_by_random">Random</string>
+    <string name="studios">Studios</string>
+    <string name="submit">Submit</string>
+    <string name="subtitle_download_too_long">Download is taking a long time, you may need to restart playback</string>
+    <string name="subtitle">Subtitle</string>
+    <string name="subtitles">Subtitles</string>
+    <string name="suggestions">Suggestions</string>
+    <string name="switch_servers">Switch servers</string>
+    <string name="switch_user">Switch</string>
+    <string name="time_left">%1$s left</string>
+    <string name="top_unwatched">Top Rated Unwatched</string>
+    <string name="trailers_title">Trailers</string>
+    <string name="tv_dvr_schedule">DVR Schedule</string>
+    <string name="tv_guide">Guide</string>
+    <string name="tv_season">Season</string>
+    <string name="tv_seasons">Seasons</string>
+    <string name="season_episode_number">S%1$d E%2$d</string>
+    <string name="season_episode_number_range">S%1$d E%2$d-E%3$d</string>
+    <string name="season_episode_number_padded">S%1$02dE%2$02d</string>
+    <string name="season_episode_number_padded_range">S%1$02dE%2$02d-E%3$02d</string>
+    <string name="episode_number_short">E%1$d</string>
+    <string name="season_number">Season %1$d</string>
+    <string name="tv_shows_title">TV Shows</string>
+    <string name="ui_interface">Interface</string>
+    <string name="unknown">Unknown</string>
+    <string name="updates">Updates</string>
+    <string name="version">Version</string>
+    <string name="video_scale">Video Scale</string>
+    <string name="video">Video</string>
+    <string name="videos">Videos</string>
+    <string name="watch_live">Watch live</string>g
+    <plurals name="years_old">
+        <item quantity="zero">%1$d years old</item>
+        <item quantity="one">%1$d year old</item>
+        <item quantity="other">%1$d years old</item>
+    </plurals>
+    <string name="play_with_transcoding">Play with transcoding</string>
+    <string name="media_information">Media Information</string>
+    <string name="show_clock">Show Clock</string>
+    <string name="aired_episode_order">Aired Episode Order</string>
+    <string name="create_playlist">Create new playlist</string>
+    <string name="add_to_playlist">Add to playlist</string>
+    <string name="one_click_pause">Pause with one click</string>
+    <string name="one_click_pause_summary_on">Press D-Pad center to pause/play</string>
+    <string name="italic_font">Italicize font</string>
+    <string name="font">Font</string>
+    <string name="background">Background</string>
+    <string name="success">Success</string>
+    <string name="official_rating">Parental Rating</string>
+    <string name="runtime_sort">Runtime</string>
+
+    <string name="extras_title">Extras</string>
+    <string name="other_extras_title">Other</string>
+    <string name="behind_the_scenes_title">Behind the Scenes</string>
+    <string name="theme_songs_title">Theme Songs</string>
+    <string name="theme_videos_title">Theme Videos</string>
+    <string name="clips_title">Clips</string>
+    <string name="deleted_scenes_title">Deleted Scenes</string>
+    <string name="interviews_title">Interviews</string>
+    <string name="scenes_title">Scenes</string>
+    <string name="samples_title">Samples</string>
+    <string name="featurettes_title">Featurettes</string>
+    <string name="shorts_title">Shorts</string>
+    <string name="favorite_items_title">Favorite %s</string>
+
+    <plurals name="trailers">
+        <item quantity="zero">Trailers</item>
+        <item quantity="one">Trailer</item>
+        <item quantity="other">Trailers</item>
+    </plurals>
+    <plurals name="other_extras">
+        <item quantity="zero">Other</item>
+        <item quantity="one">Other</item>
+        <item quantity="other">Other</item>
+    </plurals>
+    <plurals name="behind_the_scenes">
+        <item quantity="zero">Behind the scenes</item>
+        <item quantity="one">Behind the scenes</item>
+        <item quantity="other">Behind the scenes</item>
+    </plurals>
+    <plurals name="theme_songs">
+        <item quantity="zero">Theme songs</item>
+        <item quantity="one">Theme song</item>
+        <item quantity="other">Theme songs</item>
+    </plurals>
+    <plurals name="theme_videos">
+        <item quantity="zero">Theme videos</item>
+        <item quantity="one">Theme video</item>
+        <item quantity="other">Theme videos</item>
+    </plurals>
+    <plurals name="clips">
+        <item quantity="zero">Clips</item>
+        <item quantity="one">Clip</item>
+        <item quantity="other">Clips</item>
+    </plurals>
+    <plurals name="deleted_scenes">
+        <item quantity="zero">Deleted scenes</item>
+        <item quantity="one">Deleted scene</item>
+        <item quantity="other">Deleted scenes</item>
+    </plurals>
+    <plurals name="interviews">
+        <item quantity="zero">Interviews</item>
+        <item quantity="one">Interview</item>
+        <item quantity="other">Interviews</item>
+    </plurals>
+    <plurals name="scenes">
+        <item quantity="zero">Scenes</item>
+        <item quantity="one">Scene</item>
+        <item quantity="other">Scenes</item>
+    </plurals>
+    <plurals name="samples">
+        <item quantity="zero">Samples</item>
+        <item quantity="one">Sample</item>
+        <item quantity="other">Samples</item>
+    </plurals>
+    <plurals name="featurettes">
+        <item quantity="zero">Featurettes</item>
+        <item quantity="one">Featurette</item>
+        <item quantity="other">Featurettes</item>
+    </plurals>
+    <plurals name="shorts">
+        <item quantity="zero">Shorts</item>
+        <item quantity="one">Short</item>
+        <item quantity="other">Shorts</item>
+    </plurals>
+
+    <plurals name="downloads">
+        <item quantity="zero">%s downloads</item>
+        <item quantity="one">%s download</item>
+        <item quantity="other">%s downloads</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="zero">%d hours</item>
+        <item quantity="one">%d hour</item>
+        <item quantity="other">%d hours</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="zero">%s days</item>
+        <item quantity="one">%s day</item>
+        <item quantity="other">%s days</item>
+    </plurals>
+    <plurals name="items">
+        <item quantity="zero">%d items</item>
+        <item quantity="one">%d item</item>
+        <item quantity="other">%d items</item>
+    </plurals>
+    <plurals name="seconds">
+        <item quantity="zero">%d seconds</item>
+        <item quantity="one">%d second</item>
+        <item quantity="other">%d seconds</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="zero">%s minutes</item>
+        <item quantity="one">%s minute</item>
+        <item quantity="other">%s minutes</item>
+    </plurals>
+
+    <plurals name="movies">
+        <item quantity="zero">Movies</item>
+        <item quantity="one">Movie</item>
+        <item quantity="other">Movies</item>
+    </plurals>
+    <plurals name="tv_shows">
+        <item quantity="zero">TV Shows</item>
+        <item quantity="one">TV Show</item>
+        <item quantity="other">TV Shows</item>
+    </plurals>
+    <plurals name="people">
+        <item quantity="zero">People</item>
+        <item quantity="one">Person</item>
+        <item quantity="other">People</item>
+    </plurals>
+
+    <!-- Preferences/Setting specific strings -->
+    <string name="pref_key_update_last_check_threshold" translatable="false">preference.update.threshold</string>
+    <string name="pref_key_update_last_check" translatable="false">preference.update.lastTimestamp</string>
+
+    <string name="ac3_supported">Device supports AC3/Dolby Digital</string>
+    <string name="advanced_settings">Advanced Settings</string>
+    <string name="advanced_ui">Advanced UI</string>
+    <string name="app_theme">Application Theme</string>
+    <string name="auto_check_for_updates">Automatically check for updates</string>
+    <string name="auto_play_next_delay">Delay before playing next up</string>
+    <string name="auto_play_next">Auto play next up</string>
+    <string name="check_for_updates">Check for updates</string>
+    <string name="combine_continue_next_summary">Applies to TV Series only</string>
+    <string name="combine_continue_next"><![CDATA[Combine Continue Watching & Next Up]]></string>
+    <string name="direct_play_ass">Use libass for ASS subtitles</string>
+    <string name="direct_play_pgs">Direct play PGS subtitles</string>
+    <string name="downmix_stereo">Always downmix to stereo</string>
+    <string name="audio_passthrough">Audio passthrough</string>
+    <string name="audio_passthrough_summary">Send Dolby/DTS sound untouched to your TV or soundbar</string>
+    <string name="ffmpeg_extension_pref">Use FFmpeg decoder module</string>
+    <string name="global_content_scale">Default content scale</string>
+    <string name="install_update">Install update</string>
+    <string name="installed_version">Installed version</string>
+    <string name="max_homepage_items">Max items on home page rows</string>
+    <string name="nav_drawer_pins_summary">Choose the default items to show, others will be hidden</string>
+    <string name="nav_drawer_pins">Customize Navigation Drawer Items</string>
+    <string name="nav_drawer_switch_on_focus_summary_off">Click to switch pages</string>
+    <string name="nav_drawer_switch_on_focus">Switch nav drawer pages on focus</string>
+    <string name="pass_out_protection">Passout Protection</string>
+    <string name="play_theme_music">Play theme music</string>
+    <string name="playback_overrides">Playback overrides</string>
+    <string name="remember_selected_tab">Remember selected tabs</string>
+    <string name="rewatch_next_up">Enable rewatching in next up</string>
+    <string name="seek_bar_steps">Seek bar steps</string>
+    <string name="send_app_logs_summary">Useful for debugging</string>
+    <string name="send_app_logs">Send app logs to current server</string>
+    <string name="send_crash_reports_summary">Will try to send to last connected server</string>
+    <string name="send_crash_reports">Send Crash Reports</string>
+    <string name="settings">Settings</string>
+    <string name="skip_back_on_resume_preference">Skip back when resuming playback</string>
+    <string name="skip_back_preference">Skip back</string>
+    <string name="skip_commercials_behavior">Skip commercials behavior</string>
+    <string name="skip_forward_preference">Skip forward</string>
+    <string name="skip_intro_behavior">Skip intro behavior</string>
+    <string name="skip_outro_behavior">Skip outro behavior</string>
+    <string name="skip_previews_behavior">Skip previews behavior</string>
+    <string name="skip_recap_behavior">Skip recap behavior</string>
+    <string name="update_available">Update available</string>
+    <string name="update_url_summary">URL used to check for app updates</string>
+    <string name="update_url">Update URL</string>
+    <string name="font_size">Font size</string>
+    <string name="font_color">Font color</string>
+    <string name="font_opacity">Font opacity</string>
+    <string name="edge_style">Edge style</string>
+    <string name="edge_color">Edge color</string>
+    <string name="background_opacity">Background opacity</string>
+    <string name="background_style">Background style</string>
+    <string name="subtitle_style">Subtitle style</string>
+    <string name="background_color">Background color</string>
+    <string name="reset">Reset</string>
+    <string name="bold_font">Bold font</string>
+
+    <string name="player_backend">Playback Backend</string>
+    <string name="mpv_hardware_decoding">MPV: Use hardware decoding</string>
+    <string name="disable_if_crash">Disable if you experience crashes</string>
+    <string name="mpv_options">MPV Options</string>
+    <string name="exoplayer_options">ExoPlayer Options</string>
+    <string name="skip_segment_unknown">Skip Segment</string>
+    <string name="skip_segment_commercial">Skip Ads</string>
+    <string name="skip_segment_preview">Skip Preview</string>
+    <string name="skip_segment_recap">Skip Recap</string>
+    <string name="skip_segment_outro">Skip Outro</string>
+    <string name="skip_segment_intro">Skip Intro</string>
+    <string name="played">Played</string>
+    <string name="filter">Filter</string>
+    <string name="year">Year</string>
+    <string name="decade">Decade</string>
+    <string name="remove">Remove</string>
+    <string name="dolby_vision">Dolby Vision</string>
+    <string name="dolby_atmos">Dolby Atmos</string>
+    <string name="mpv_use_gpu_next">MPV: Use gpu-next</string>
+    <string name="mpv_conf">Edit mpv.conf</string>
+    <string name="discard_change">Discard changes?</string>
+    <string name="subtitle_margin">Margin</string>
+    <string name="verbose_logging">Verbose logging</string>
+    <string name="enter_pin">Enter PIN</string>
+    <string name="sign_in_auto">Sign in automatically</string>
+    <string name="use_server_credentials">Login via server</string>
+    <string name="press_enter_to_confirm">Press center to confirm</string>
+    <string name="require_pin_code">Require PIN for profile</string>
+    <string name="require_login">Require login for profile</string>
+    <string name="confirm_pin">Confirm PIN</string>
+    <string name="incorrect">Incorrect</string>
+    <string name="pin_too_short">PIN must be 4 keys or longer</string>
+    <string name="will_remove_pin">Will remove PIN</string>
+    <string name="pin_digits_hint">[0–9]</string>
+    <string name="image_cache_size">Image disk cache size (MB)</string>
+    <string name="disable_audio_offload">Disable audio hardware offload</string>
+    <string name="disable_audio_offload_summary">Disabling offloading audio decoding may fix playback freezes on some devices</string>
+    <string name="view_options">View options</string>
+    <string name="columns">Columns</string>
+    <string name="spacing">Spacing</string>
+    <string name="aspect_ratio">Aspect Ratio</string>
+    <string name="show_details">Show details</string>
+    <string name="image_type">Image type</string>
+    <string name="cast_and_crew"><![CDATA[Cast & Crew]]></string>
+    <string name="guest_stars">Guest stars</string>
+    <string name="edge_size">Edge size</string>
+    <string name="refresh_rate_switching">Refresh rate switching</string>
+    <string name="automatic">Automatic</string>
+    <string name="username_or_password">Use username/password</string>
+    <string name="login">Login</string>
+    <string name="general">General</string>
+    <string name="container">Container</string>
+    <string name="title">Title</string>
+    <string name="codec">Codec</string>
+    <string name="profile">Profile</string>
+    <string name="level">Level</string>
+    <string name="resolution">Resolution</string>
+    <string name="anamorphic">Anamorphic</string>
+    <string name="interlaced">Interlaced</string>
+    <string name="framerate">Framerate</string>
+    <string name="bit_depth">Bit depth</string>
+    <string name="video_range">Video range</string>
+    <string name="video_range_type">Video range type</string>
+    <string name="color_space">Color space</string>
+    <string name="color_transfer">Color transfer</string>
+    <string name="color_primaries">Color primaries</string>
+    <string name="pixel_format">Pixel format</string>
+    <string name="ref_frames">Ref frames</string>
+    <string name="nal">NAL</string>
+    <string name="language">Language</string>
+    <string name="layout">Layout</string>
+    <string name="channels">Channels</string>
+    <string name="sample_rate">Sample rate</string>
+    <string name="avc">AVC</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="sdr">SDR</string>
+    <string name="hdr">HDR</string>
+    <string name="hdr10">HDR10</string>
+    <string name="hdr10_plus">HDR10+</string>
+    <string name="hlg">HLG</string>
+    <string name="bit_unit">bit</string>
+    <string name="sample_rate_unit">Hz</string>
+    <string name="show_titles">Show titles</string>
+    <string name="live_tv_repeat">Repeat</string>
+    <string name="favorite_channels_at_beginning">Show favorite channels first</string>
+    <string name="sort_channels_recently_watched">Sort channels by recently watched</string>
+    <string name="color_code_programs">Color-code programs</string>
+    <string name="subtitle_delay">Subtitle delay</string>
+    <string name="backdrop_display">Backdrop style</string>
+    <string name="combined_search_results">Combined search results</string>
+    <string name="combined_search_results_on">Show all results in a single list</string>
+    <string name="combined_search_results_off">Show results by category</string>
+    <string name="show_voice_search_button">Show voice search button</string>
+    <string name="visible_ui">Visible</string>
+    <string name="hidden_ui">Hidden</string>
+    <string name="results">Results</string>
+    <string name="resolution_switching">Resolution switching</string>
+    <string name="local">Local</string>
+    <string name="play_trailer">Play trailer</string>
+    <string name="no_trailers">No trailers</string>
+    <string name="clear_track_choices">Clear track choices</string>
+    <string name="dts_x">DTS:X</string>
+    <string name="dts_hd">DTS:HD</string>
+    <string name="dts_hd_ma">DTS:HD MA</string>
+    <string name="truehd">TrueHD</string>
+    <string name="dolby_digital">DD</string>
+    <string name="dolby_digital_plus">DD+</string>
+    <string name="dts">DTS</string>
+    <string name="force_dovi_profile_7">Direct play Dolby Vision Profile 7</string>
+    <string name="force_dovi_profile_7_summary">Ignores device compatibility checks</string>
+    <string name="prefer_dovi_over_hdr10_plus">Prefer Dolby Vision over HDR10+</string>
+    <string name="prefer_dovi_over_hdr10_plus_summary">Removes HDR10+ metadata from Dolby Vision videos, for TVs that otherwise play them as HDR10+</string>
+
+    <string name="discover">Discover</string>
+    <string name="request">Request</string>
+    <string name="pending">Pending</string>
+    <string name="quick_connect">Quick Connect</string>
+    <string name="quick_connect_summary">Authorize another device to log in to your account</string>
+    <string name="quick_connect_code">Enter Quick Connect code</string>
+    <string name="quick_connect_code_error">Code must be 6 digits</string>
+    <string name="quick_connect_success">Device authorized successfully</string>
+    <string name="password">Password</string>
+    <string name="username">Username</string>
+    <string name="url">URL</string>
+    <string name="trending">Trending</string>
+    <string name="upcoming_movies">Upcoming Movies</string>
+    <string name="upcoming_tv">Upcoming TV Shows</string>
+    <string name="request_4k">Request in 4K</string>
+    <string name="software_decoding_av1">AV1 software decoding</string>
+    <string name="upgrade_mpv_toast">MPV is now the default player except for HDR.\nYou can change this in settings.</string>
+    <string name="hdr_subtitle_style">HDR subtitle style</string>
+    <string name="image_subtitle_opacity">Image subtitle opacity</string>
+
+    <string name="brightness">Brightness</string>
+    <string name="contrast">Contrast</string>
+    <string name="saturation">Saturation</string>
+    <string name="hue">Hue</string>
+    <string name="red">Red</string>
+    <string name="green">Green</string>
+    <string name="blue">Blue</string>
+    <string name="blur">Blur</string>
+    <string name="save_for_album">Save for album</string>
+    <string name="play_slideshow">Play slideshow</string>
+    <string name="stop_slideshow">Stop slideshow</string>
+    <string name="slideshow_at_beginning">At beginning</string>
+    <string name="no_more_images">No more photos</string>
+    <string name="rotate_left">Rotate left</string>
+    <string name="rotate_right">Rotate right</string>
+    <string name="zoom_in">Zoom in</string>
+    <string name="zoom_out">Zoom out</string>
+    <string name="slideshow_duration">Slideshow duration</string>
+    <string name="play_videos_during_slideshow">Play videos during slideshow</string>
+    <string name="send_media_info_log_to_server">Send media info log to server</string>
+    <string name="no_limit">No limit</string>
+    <string name="max_days_next_up">Max days in Next Up</string>
+    <string name="albums">Albums</string>
+    <string name="artists">Artists</string>
+    <string name="songs">Songs</string>
+    <string name="go_to_artist">Go to artist</string>
+    <string name="now_playing">Now playing</string>
+    <string name="instant_mix">Instant mix</string>
+    <string name="go_to_album">Go to album</string>
+    <string name="add_to_queue">Add to queue</string>
+
+    <string name="add_row">Add row</string>
+    <string name="genres_in">Genres in %1$s</string>
+    <string name="recently_released_in">Recently released in %1$s</string>
+    <string name="height">Height</string>
+    <string name="apply_all_rows">Apply to all rows</string>
+    <string name="customize_home">Customize home page</string>
+    <string name="home_rows">Home rows</string>
+    <string name="load_from_server">Load from server user profile</string>
+    <string name="save_to_server">Save to server user profile</string>
+    <string name="load_from_web_client">Load from web client</string>
+    <string name="use_series">Use series image</string>
+    <string name="add_row_for">Add row for %1$s</string>
+    <string name="overwrite_server_settings">Overwrite settings on server?</string>
+    <string name="overwrite_local_settings">Overwrite local settings?</string>
+    <string name="for_episodes">For episodes</string>
+    <string name="suggestions_for">Suggestions for %1$s</string>
+    <string name="increase_all_cards_size">Increase size for all cards</string>
+    <string name="decrease_all_cards_size">Decrease size for all cards</string>
+    <string name="use_thumb_images">Use thumb images</string>
+    <string name="settings_saved">Settings saved</string>
+    <string name="display_presets">Display presets</string>
+    <string name="display_presets_description">Built-in presets to quickly style all rows</string>
+    <string name="customize_home_summary">Choose rows and images on the home page</string>
+    <string name="prefer_ac3_for_surround_summary"><![CDATA[Transcode non-stereo audio to AC3/Dolby Digital]]></string>
+    <string name="prefer_ac3_for_surround">Use AC3 for surround sound audio</string>
+    <string name="start_after">Start after</string>
+    <string name="animate">Animate</string>
+    <string name="max_age_rating">Max age rating</string>
+    <string name="no_max">No max</string>
+    <string name="for_all_ages">For all ages</string>
+    <string name="up_to_age">Up to age %s</string>
+    <string name="screensaver">Screensaver</string>
+    <string name="screensaver_settings">Screensaver settings</string>
+    <string name="start_screensaver">Start screensaver</string>
+    <string name="duration">Duration</string>
+    <string name="photos">Photos</string>
+    <string name="include_types">Include types</string>
+    <string name="include_types_summary">What types of items to show images for</string>
+    <string name="content_scale_fit">Fit</string>
+    <string name="content_scale_crop">Crop</string>
+    <string name="content_scale_fill">Fill</string>
+    <string name="content_scale_fill_width">Fill width</string>
+    <string name="content_scale_fill_height">Fill height</string>
+    <string name="display_preset_default">Wholphin Default</string>
+    <string name="display_preset_compact">Wholphin Compact</string>
+    <string name="display_preset_series_thumb">Series Thumb images</string>
+    <string name="display_preset_episode_thumbnails">Episode Thumbnail images</string>
+
+    <string name="volume_lowest">Lowest</string>
+    <string name="volume_low">Low</string>
+    <string name="volume_medium">Medium</string>
+    <string name="volume_high">High</string>
+    <string name="volume_full">Full</string>
+    <string-array name="theme_song_volume">
+        <item>@string/disabled</item>
+        <item>@string/volume_lowest</item>
+        <item>@string/volume_low</item>
+        <item>@string/volume_medium</item>
+        <item>@string/volume_high</item>
+        <item>@string/volume_full</item>
+    </string-array>
+
+    <string name="purple">Purple</string>
+    <string name="orange">Orange</string>
+    <string name="bold_blue">Bold Blue</string>
+    <string name="black">Black</string>
+    <string name="brown">Brown</string>
+    <string-array name="app_theme_colors">
+        <item>@string/purple</item>
+        <item>@string/blue</item>
+        <item>@string/green</item>
+        <item>@string/orange</item>
+        <item>@string/bold_blue</item>
+        <item>@string/black</item>
+        <item>@string/red</item>
+        <item>@string/brown</item>
+    </string-array>
+
+    <string name="skip_ignore">Ignore</string>
+    <string name="skip_automatically">Skip automatically</string>
+    <string name="skip_ask">Ask to skip</string>
+    <string-array name="skip_behaviors">
+        <item>@string/skip_ignore</item>
+        <item>@string/skip_automatically</item>
+        <item>@string/skip_ask</item>
+    </string-array>
+
+    <string-array name="content_scale">
+        <item>@string/content_scale_fit</item>
+        <item>@string/none</item>
+        <item>@string/content_scale_crop</item>
+        <item>@string/content_scale_fill</item>
+        <item>@string/content_scale_fill_width</item>
+        <item>@string/content_scale_fill_height</item>
+    </string-array>
+
+    <string name="ffmpeg_fallback">Only use FFmpeg if no built-in decoder exists</string>
+    <string name="ffmpeg_prefer">Prefer to use FFmpeg over built-in decoders</string>
+    <string name="ffmpeg_never">Never use FFmpeg decoders</string>
+    <string-array name="ffmpeg_extension_options">
+        <item>@string/ffmpeg_fallback</item>
+        <item>@string/ffmpeg_prefer</item>
+        <item>@string/ffmpeg_never</item>
+    </string-array>
+
+    <string name="next_up_playback_end">At the end of playback</string>
+    <string name="next_up_outro">During end credits/outro</string>
+    <string name="next_up_never">Never</string>
+    <string-array name="show_next_up_when_options">
+        <item>@string/next_up_playback_end</item>
+        <item>@string/next_up_outro</item>
+        <item>@string/next_up_never</item>
+    </string-array>
+
+    <string name="white">White</string>
+    <string name="light_gray">Light gray</string>
+    <string name="dark_gray">Dark gray</string>
+    <string name="yellow">Yellow</string>
+    <string name="cyan">Cyan</string>
+    <string name="magenta">Magenta</string>
+    <string-array name="font_colors">
+        <item>@string/white</item>
+        <item>@string/black</item>
+        <item>@string/light_gray</item>
+        <item>@string/dark_gray</item>
+        <item>@string/red</item>
+        <item>@string/yellow</item>
+        <item>@string/green</item>
+        <item>@string/cyan</item>
+        <item>@string/blue</item>
+        <item>@string/magenta</item>
+    </string-array>
+
+    <string name="subtitle_edge_outline">Outline</string>
+    <string name="subtitle_edge_shadow">Shadow</string>
+    <string-array name="subtitle_edge">
+        <item>@string/none</item>
+        <item>@string/subtitle_edge_outline</item>
+        <item>@string/subtitle_edge_shadow</item>
+    </string-array>
+
+    <string name="background_style_wrap">Wrap</string>
+    <string name="background_style_boxed">Boxed</string>
+    <string-array name="background_style">
+        <item>@string/none</item>
+        <item>@string/background_style_wrap</item>
+        <item>@string/background_style_boxed</item>
+    </string-array>
+
+    <string name="exoplayer" translatable="false">ExoPlayer</string>
+    <string name="mpv" translatable="false">MPV</string>
+    <string name="prefer_mpv">Prefer MPV</string>
+    <string name="external_player">External Player</string>
+    <string-array name="player_backend_options">
+        <item>@string/exoplayer</item>
+        <item>@string/mpv</item>
+        <item>@string/prefer_mpv</item>
+        <item>@string/external_player</item>
+    </string-array>
+
+    <string name="player_backend_options_subtitles_prefer_mpv">Use ExoPlayer for HDR playback</string>
+    <string-array name="player_backend_options_subtitles">
+        <item /><!-- Intentionally blank -->
+        <item /><!-- Intentionally blank -->
+        <item>@string/player_backend_options_subtitles_prefer_mpv</item>
+        <item /><!-- Intentionally blank -->
+    </string-array>
+
+    <string name="aspect_ratios_poster">Poster (2:3)</string>
+    <string name="aspect_ratios_16_9">16:9</string>
+    <string name="aspect_ratios_4_3">4:3</string>
+    <string name="aspect_ratios_square">Square (1:1)</string>
+    <string-array name="aspect_ratios">
+        <item>@string/aspect_ratios_poster</item>
+        <item>@string/aspect_ratios_16_9</item>
+        <item>@string/aspect_ratios_4_3</item>
+        <item>@string/aspect_ratios_square</item>
+    </string-array>
+
+    <string name="image_type_primary">Primary</string>
+    <string name="image_type_thumb">Thumb</string>
+    <string-array name="image_types">
+        <item>@string/image_type_primary</item>
+        <item>@string/image_type_thumb</item>
+        <!--        <item>Banner</item>-->
+    </string-array>
+    <string name="view_options_type_grid">Grid</string>
+    <string name="view_options_type_list">List</string>
+    <string name="view_options_type_list_compact">Compact List</string>
+    <string-array name="view_options_types">
+        <item>@string/view_options_type_grid</item>
+        <item>@string/view_options_type_list</item>
+        <item>@string/view_options_type_list_compact</item>
+    </string-array>
+
+    <string name="backdrop_style_dynamic">Image with dynamic color</string>
+    <string name="backdrop_style_image">Image only</string>
+    <string name="enter_url_api_key"><![CDATA[Enter URL & API Key]]></string>
+    <string name="api_key">API Key</string>
+    <string name="search_and_download_subtitles"><![CDATA[Search & download subtitles]]></string>
+    <string name="no_subtitles_found">No remote subtitles were found</string>
+    <string name="series_continueing">Present</string>
+    <string name="in_app_screensaver">Use in-app screensaver</string>
+    <string name="delete_item">Are you sure you want to delete this item?</string>
+    <string name="show_media_management">Show media management options</string>
+    <string-array name="backdrop_style_options">
+        <item>@string/backdrop_style_dynamic</item>
+        <item>@string/backdrop_style_image</item>
+        <item>@string/none</item>
+    </string-array>
+
+    <string-array name="screensaver_item_types">
+        <item>@string/movies_title</item>
+        <item>@string/tv_shows_title</item>
+        <item>@string/photos</item>
+    </string-array>
+
+    <string-array name="display_toggle_types">
+        <item>@string/official_rating</item>
+        <item>@string/critic_rating</item>
+        <item>@string/community_rating</item>
+    </string-array>
+    <string-array name="display_toggle_types_subtitles">
+        <item></item><!-- Intentionally blank -->
+        <item>@string/tomatoes</item>
+        <item>@string/stars</item>
+    </string-array>
+
+    <string name="search_for">Search %s</string>
+
+    <string name="actor">Actor</string>
+    <string name="composer">Composer</string>
+    <string name="writer">Writer</string>
+    <string name="guest_star">Guest star</string>
+    <string name="producer">Producer</string>
+    <string name="conductor">Conductor</string>
+    <string name="lyricist">Lyricist</string>
+    <string name="arranger">Arranger</string>
+    <string name="engineer">Engineer</string>
+    <string name="mixer">Mixer</string>
+    <string name="creator">Creator</string>
+    <string name="artist">Artist</string>
+    <string name="album_artist">Album artist</string>
+    <string name="album">Album</string>
+    <string name="popular_songs">Popular songs</string>
+    <string name="play_next">Play next</string>
+    <string name="music_videos">Music videos</string>
+    <string name="lyrics">Lyrics</string>
+    <string name="hide_lyrics">Hide lyrics</string>
+    <string name="show_lyrics">Show lyrics</string>
+    <string name="song_has_lyrics">Song has lyrics</string>
+    <string name="remove_from_queue">Remove from queue</string>
+    <string name="show_album_cover">Show album cover</string>
+    <string name="show_visualizer">Show visualizer</string>
+    <string name="show_backdrop">Show backdrop</string>
+    <string name="play_as_type">Play as?</string>
+    <string name="visualizer_rationale">Visualizing the currently playing audio requires permission to record audio.</string>
+    <string name="continue_string">Continue</string>
+    <string name="select_all">Select all</string>
+    <string name="separate_types">Separate types</string>
+    <string name="prefer_logos">Prefer showing logos for titles</string>
+    <string name="updated_toast">Wholphin updated to %s</string>
+    <string name="remove_continue_watching">Remove from continue watching</string>
+    <string name="remove_next_up">Remove series from next up</string>
+    <string name="view_removed_next_up">View series removed from next up</string>
+    <string name="view_more">View more</string>
+    <string name="discover_tv">Discover TV Shows</string>
+    <string name="discover_movies">Discover Movies</string>
+    <string name="studios_in">Studios in %1$s</string>
+    <string name="last_played">Last played</string>
+    <string name="system_default">System default</string>
+    <string name="ass_subtitle_mode_libass">Direct play with libass</string>
+    <string name="ass_subtitle_mode_exoplayer">Direct play with ExoPlayer built-in</string>
+    <string name="ass_subtitle_mode_transcode">Burn in/transcode on server</string>
+    <string name="ass_subtitle_playback">SSA/ASS subtitle playback</string>
+    <string name="cinema_mode">Cinema mode</string>
+    <string name="show_more">Show %1$s more</string>
+    <string name="skip_behavior">Skip behavior</string>
+    <string name="skip_behavior_summary">For intros, credits, etc</string>
+    <string name="play_with">Play with</string>
+    <string name="transcoding">Transcoding</string>
+    <string name="user_interface_language">User interface language</string>
+    <string name="display_toggles_title">Ratings display</string>
+    <string name="display_toggles_summary">Customize which to display</string>
+    <string name="profile_protection">Profile protection</string>
+    <string name="continue_watching_click_behavior">Continue watching/Next up click behavior</string>
+    <string name="continue_watching_click_summary_on">Play on click</string>
+    <string name="continue_watching_click_summary_off">Show details on click</string>
+    <array name="ass_subtitle_modes">
+        <item>@string/ass_subtitle_mode_libass</item>
+        <item>@string/ass_subtitle_mode_exoplayer</item>
+        <item>@string/ass_subtitle_mode_transcode</item>
+    </array>
+    <array name="ass_subtitle_modes_summary">
+        <item>@string/default_track</item>
+        <item></item><!-- Intentionally blank -->
+        <item></item><!-- Intentionally blank -->
+    </array>
+    <string name="stars">Stars</string>
+    <string name="tomatoes">Tomatoes</string>
+    <string name="sort">Sort</string>
+    <string name="split_into_separate_rows">Split into separate rows</string>
+    <string name="genre_movies">%1$s Movies</string>
+    <string name="genre_tv_shows">%1$s TV Shows</string>
+    <string name="quality_profile">Quality profile</string>
+    <string name="is_default">Default</string>
+    <string name="root_folder">Root folder</string>
+    <string name="popularity">Popularity</string>
+    <string name="production_status">Production status</string>
+    <string name="different_for_hdr">Use different style for HDR</string>
+    <string name="experimental_settings">Experimental settings</string>
+    <string name="confirm_enable_experimental_title">Enable experimental settings?</string>
+    <string name="confirm_enable_experimental_body">Experimental settings may be unstable!\n\n These may removed or changed in any release.</string>
+    <string name="video_tunneling">Video tunneling</string>
+
+    <string name="d_pad_seek_mode_title">D-Pad seek bar mode</string>
+    <string name="dpad_seek_mode_minimal">Minimal</string>
+    <string name="dpad_seek_mode_trickplay">Trickplay</string>
+    <string-array name="dpad_seek_mode_options">
+        <item>@string/dpad_seek_mode_minimal</item>
+        <item>@string/dpad_seek_mode_trickplay</item>
+        <item>@string/none</item>
+    </string-array>
+    <string name="dpad_seek_mode_minimal_summary">Small seek bar along the bottom of the screen (default)</string>
+    <string name="dpad_seek_mode_trickplay_summary">Seek bar with trickplay preview images</string>
+    <string name="dpad_seek_mode_none_summary">No seek bar</string>
+    <string-array name="dpad_seek_mode_summaries">
+        <item>@string/dpad_seek_mode_minimal_summary</item>
+        <item>@string/dpad_seek_mode_trickplay_summary</item>
+        <item>@string/dpad_seek_mode_none_summary</item>
+    </string-array>
+
+    <string name="blocklisted">Blocklisted</string>
+    <string name="unavailable">Unavailable</string>
+    <string name="subtitle_mode">Subtitle mode</string>
+
+    <string name="use_user_profile">Use your profile setting</string>
+
+    <string name="subtitle_mode_default">Default</string>
+    <string name="subtitle_mode_smart">Smart</string>
+    <string name="subtitle_mode_only_forced">Only Forced</string>
+    <string name="subtitle_mode_always">Always</string>
+    <string name="subtitle_mode_none">None</string>
+    <string-array name="subtitle_mode_options">
+        <item>@string/use_user_profile</item>
+        <item>@string/subtitle_mode_default</item>
+        <item>@string/subtitle_mode_smart</item>
+        <item>@string/subtitle_mode_only_forced</item>
+        <item>@string/subtitle_mode_always</item>
+        <item>@string/subtitle_mode_none</item>
+    </string-array>
+
+    <string-array name="home_click_to_play_options">
+        <item>@string/continue_watching_click_summary_off</item>
+        <item>@string/continue_watching_click_summary_on</item>
+    </string-array>
+
+    <string name="preferred_subtitle_language">Preferred subtitle language</string>
+    <string name="preferred_audio_language">Preferred audio language</string>
+    <string name="override_user_profile_settings">More user profile settings</string>
+    <string name="override_user_profile_settings_summary">Override your user profile settings from the server</string>
+    <string name="any_language">Any language</string>
+    <string name="hash_matches">Hash matches</string>
+    <string name="subtitles_hearing_impaired">SDH</string>
+    <string name="programs">TV programs</string>
+    <string name="recordings">Recordings</string>
+    <string name="folders_title">Folders</string>
+    <string name="user_views">User views</string>
+    <string name="books">Books</string>
+    <string name="audio_books">Audio books</string>
+    <string name="server_version_not_supported">Server version not supported</string>
+    <string name="appears_on">Appears on</string>
+    <string name="dim_after_delay">Dim screen after delay</string>
+    <string name="dim_percentage">Dim percentage</string>
+    <string name="dim_screen">Dim screen</string>
+    <string name="photo_albums">Photo albums</string>
+    <string name="no_favorites_found">No favorites found!</string>
+    <string name="remove_from_playlist">Remove from playlist</string>
+    <string name="login_credentials_expired">Credentials expired, please login in again</string>
+    <string name="login_not_authorized">You are not authorized to access the server at this time</string>
+    <string name="max_resolution">Max resolution before transcoding</string>
+
+    <string name="resolution_8k">8K</string>
+    <string name="resolution_4k">4K</string>
+    <string name="resolution_1080">1080</string>
+    <string name="resolution_720">720</string>
+    <string name="resolution_576">576</string>
+    <string name="resolution_480">480</string>
+    <string name="resolution_360">360</string>
+    <string-array name="max_resolution_options">
+        <item>@string/no_limit</item>
+        <item>@string/resolution_8k</item>
+        <item>@string/resolution_4k</item>
+        <item>@string/resolution_1080</item>
+        <item>@string/resolution_720</item>
+        <item>@string/resolution_576</item>
+        <item>@string/resolution_480</item>
+        <item>@string/resolution_360</item>
+    </string-array>
+    <plurals name="episodes_count">
+        <item quantity="zero">%1$d Episodes</item>
+        <item quantity="one">%1$d Episode</item>
+        <item quantity="other">%1$d Episodes</item>
+    </plurals>
+
+    <!-- Superflix finish round: tray, search capsule, settings, player, updater -->
+    <string name="plavio_nav_home">Home</string>
+    <string name="plavio_nav_live">Live TV</string>
+    <string name="plavio_nav_downloads">Downloads</string>
+    <string name="plavio_download_action">Download</string>
+    <string name="plavio_detail_cast">Cast</string>
+    <string name="plavio_detail_summary">Summary</string>
+    <string name="plavio_more">more</string>
+    <string name="plavio_less">less</string>
+    <string name="plavio_read_more">Read more</string>
+    <string name="plavio_close">Close</string>
+    <string name="plavio_detail_finding_stream">Finding best stream…</string>
+    <string name="plavio_actor_unavailable">This actor\'s page isn\'t available from your addons.</string>
+    <string name="plavio_actor_movies">Movies</string>
+    <string name="plavio_actor_series">Series</string>
+    <string name="plavio_live_loading">Loading channels…</string>
+    <string name="plavio_live_empty">No live channels yet. Live TV comes from your addons — add one with TV channels in the Addons tab.</string>
+    <string name="plavio_downloads_empty">Nothing downloaded yet. Open a title, pick a source, and tap the download button on a stream.</string>
+    <string name="plavio_search_people">People</string>
+    <string name="plavio_setting_on">On</string>
+    <string name="plavio_setting_off">Off</string>
+    <string name="plavio_sub_languages">Languages</string>
+    <string name="plavio_sub_none">None</string>
+    <string name="plavio_sub_forced">Forced</string>
+    <string name="plavio_sub_style">Style</string>
+    <string name="plavio_sub_delay">Subtitle Delay</string>
+    <string name="plavio_sub_track">Track</string>
+    <string name="plavio_sub_timing">Timing sync</string>
+    <string name="plavio_sub_size">Size</string>
+    <string name="plavio_sub_position">Position</string>
+    <string name="plavio_sub_pos_bottom">Bottom</string>
+    <string name="plavio_sub_pos_lower">Lower</string>
+    <string name="plavio_sub_pos_raised">Raised</string>
+    <string name="plavio_sub_bg_none">None</string>
+    <string name="plavio_sub_bg_dim">Dim</string>
+    <string name="plavio_sub_bg_solid">Solid</string>
+    <string name="plavio_sub_delay_hint">Delay and Auto Sync work with addon subtitles — pick one under Subtitles first.</string>
+    <string name="plavio_sub_font_size">Font Size</string>
+    <string name="plavio_sub_bold">Bold</string>
+    <string name="plavio_sub_color">Text Color</string>
+    <string name="plavio_sub_opacity">Text Opacity</string>
+    <string name="plavio_sub_outline">Outline</string>
+    <string name="plavio_sub_outline_color">Outline Color</string>
+    <string name="plavio_sub_background">Background</string>
+    <string name="plavio_sub_background_opacity">Background Opacity</string>
+    <string name="plavio_sub_edge">Edge</string>
+    <string name="plavio_sub_edge_none">None</string>
+    <string name="plavio_sub_edge_shadow">Shadow</string>
+    <string name="plavio_sub_edge_raised">Raised</string>
+    <string name="plavio_sub_edge_depressed">Depressed</string>
+    <string name="plavio_sub_edge_color">Edge Color</string>
+    <string name="plavio_sub_bottom_offset">Bottom Offset</string>
+    <string name="plavio_sub_auto_sync">Auto Sync</string>
+    <string name="plavio_sub_reload">Reload</string>
+    <string name="plavio_sub_capture">Capture</string>
+    <string name="plavio_sub_capturing">Listening…</string>
+    <string name="plavio_sub_no_cues">No lines found near this point.</string>
+    <string name="plavio_sub_reset">Reset Defaults</string>
+    <string name="plavio_sub_reset_short">Reset</string>
+    <string name="plavio_sub_embedded">Embedded</string>
+    <string name="plavio_player_next">Next</string>
+    <string name="plavio_player_previous">Previous</string>
+    <string name="plavio_player_subs">Subs</string>
+    <string name="plavio_player_episodes">Episodes</string>
+    <string name="plavio_up_next">Up next</string>
+    <string name="plavio_playing_in">Playing in %1$d</string>
+    <string name="plavio_play_now">Play now</string>
+    <string name="plavio_cancel">Cancel</string>
+    <string name="plavio_no_streams_episode">No streams for that episode.</string>
+    <string name="plavio_nav_addons">Addons</string>
+    <string name="plavio_nav_settings">Settings</string>
+    <string name="plavio_search_capsule_hint">Search movies and shows…</string>
+    <string name="plavio_tagline">Your streaming universe</string>
+
+    <string name="plavio_settings_title">Settings</string>
+    <string name="plavio_settings_version">Version %1$s</string>
+    <string name="plavio_settings_appearance">Appearance</string>
+    <string name="plavio_settings_accent">Accent colour</string>
+    <string name="plavio_settings_player">Player</string>
+    <string name="plavio_settings_backend">Playback engine</string>
+    <string name="plavio_settings_backend_exo">ExoPlayer</string>
+    <string name="plavio_settings_backend_mpv">MPV</string>
+    <string name="plavio_settings_backend_prefer_mpv">Auto</string>
+    <string name="plavio_settings_subtitles">Subtitles</string>
+    <string name="plavio_settings_subtitle_size">Subtitle size</string>
+    <string name="plavio_settings_subtitle_small">Small</string>
+    <string name="plavio_settings_subtitle_medium">Medium</string>
+    <string name="plavio_settings_subtitle_large">Large</string>
+    <string name="plavio_settings_subtitle_xlarge">Extra large</string>
+    <string name="plavio_settings_addons">Addons</string>
+    <string name="plavio_settings_manage_addons">Manage addons</string>
+    <string name="plavio_settings_updates">Updates</string>
+    <string name="plavio_settings_auto_update">Check for updates automatically</string>
+    <string name="plavio_settings_check_updates">Check for updates</string>
+    <string name="plavio_live_search_hint">Search channels</string>
+    <string name="plavio_live_no_matches">No channels match your search.</string>
+    <string name="plavio_live_badge">LIVE</string>
+    <string name="plavio_live_now">Now: %1$s</string>
+    <string name="plavio_downloads_pause">Pause</string>
+    <string name="plavio_downloads_resume">Resume</string>
+    <string name="plavio_search_space">Space</string>
+    <string name="plavio_search_delete">Delete</string>
+    <string name="plavio_search_done">Done</string>
+    <string name="plavio_account_guest">Guest</string>
+    <string name="plavio_account_synced">Synced</string>
+    <string name="plavio_account_change_photo">Change photo</string>
+    <string name="plavio_account_photo_failed">Could not use that photo.</string>
+    <string name="plavio_account_username">Username</string>
+    <string name="plavio_account_display_name">Display name</string>
+    <string name="plavio_account_password_row">Password</string>
+    <string name="plavio_account_change_password">Change password</string>
+    <string name="plavio_account_sync_row">Sync &amp; backup</string>
+    <string name="plavio_account_connected_row">Connected services</string>
+    <string name="plavio_account_section_sync">Sync</string>
+    <string name="plavio_account_status_connected">Connected</string>
+    <string name="plavio_account_status_not_connected">Not connected</string>
+    <string name="plavio_account_profiles_explainer">Each profile keeps its own watched history, Continue Watching and Live favourites.</string>
+    <string name="plavio_account_sign_out_title">Sign out?</string>
+    <string name="plavio_account_sign_out_text">Sync will stop on this TV. Your library stays in your account.</string>
+    <string name="plavio_play">Play</string>
+    <string name="plavio_download">Download</string>
+    <string name="plavio_detail_episodes">Episodes</string>
+    <string name="plavio_detail_specials">Specials</string>
+    <string name="plavio_detail_unwatched">Unwatched</string>
+    <string name="plavio_detail_watched">Watched</string>
+    <string name="plavio_detail_watching">Watching · %1$d%%</string>
+    <string name="plavio_filter_any">Any</string>
+    <!-- v0.3.26: launch resume prompt -->
+    <string name="plavio_launch_resume_title">Continue watching %1$s?</string>
+    <string name="plavio_launch_resume_episode">Season %1$d · Episode %2$d</string>
+    <string name="plavio_launch_resume_dismiss">Dismiss</string>
+    <string name="plavio_filter_recommended">Recommended</string>
+    <string name="plavio_filter_none">No streams match this filter.</string>
+    <string name="plavio_recommended_chip">★ RECOMMENDED</string>
+    <string name="plavio_add_my_list">+ My List</string>
+    <string name="plavio_in_my_list">✓ In My List</string>
+    <!-- v0.3.21 redesign: Library -->
+    <string name="plavio_library_title">Library</string>
+    <string name="plavio_library_watchlist">Watchlist</string>
+    <string name="plavio_library_watched">Watched</string>
+    <string name="plavio_library_my_lists">My Lists</string>
+    <string name="plavio_library_up_next">Up Next</string>
+    <string name="plavio_library_upcoming">Upcoming</string>
+    <string name="plavio_library_my_watchlist">My Watchlist</string>
+    <string name="plavio_library_see_all">See all</string>
+    <string name="plavio_library_episodes_count">%1$d episodes</string>
+    <string name="plavio_library_items_count">%1$d items</string>
+    <string name="plavio_library_sort">Sort</string>
+    <string name="plavio_library_sort_recent">Recent</string>
+    <string name="plavio_library_sort_az">A–Z</string>
+    <string name="plavio_library_sort_rating">Rating</string>
+    <string name="plavio_library_empty">Nothing here yet. Save titles with + My List and they will show up here.</string>
+    <string name="plavio_library_watchlist_empty">Your watchlist is empty. Add titles with + My List on any title page.</string>
+    <string name="plavio_library_watched_empty">Nothing watched yet.</string>
+    <string name="plavio_library_lists_empty">No lists yet. Lists you make on your phone show up here after a sync.</string>
+    <string name="plavio_library_connect_title">Connect %1$s</string>
+    <string name="plavio_library_connect_text">Connect %1$s in the Superflix app on your phone, then sync your Superflix account here — your %1$s library comes with it.</string>
+    <string name="plavio_library_open_account">Open Account</string>
+    <!-- v0.3.21 redesign: settings landing subtitles, in the sample's words -->
+    <string name="plavio_settings_landing_playback_sub">Autoplay: Settings rule first</string>
+    <string name="plavio_settings_landing_streams_sub">Quality rule · Highest when no rule set</string>
+    <string name="plavio_settings_landing_addons_sub">%1$d installed · %2$s</string>
+    <string name="plavio_settings_landing_account_in">Signed in · Sync on</string>
+    <string name="plavio_settings_about">About</string>
+    <string name="plavio_settings_licenses">License information</string>
+    <string name="plavio_settings_account">Account</string>
+    <string name="plavio_settings_profiles">Profiles</string>
+    <string name="plavio_settings_landing_profiles_sub">Active profile: %1$s</string>
+    <string name="plavio_profiles_heading">Profiles</string>
+    <string name="plavio_profiles_sub">Each profile keeps its own watched history, Continue Watching, Live favourites and followed people. My List, custom lists, downloads and settings are shared by all profiles.</string>
+    <string name="plavio_profiles_active">Active</string>
+    <string name="plavio_profiles_use">Use</string>
+    <string name="plavio_profiles_add">Add profile</string>
+    <string name="plavio_profiles_name_hint">Tap OK to enter a name</string>
+    <string name="plavio_profiles_rename">Rename</string>
+    <string name="plavio_profiles_remove">Remove</string>
+    <string name="plavio_profiles_save">Save</string>
+    <string name="plavio_profiles_picker_title">Who\'s watching?</string>
+    <string name="plavio_settings_account_sub">Sign in for backup &amp; sync</string>
+    <string name="plavio_settings_autoplay_best">Autoplay best stream</string>
+    <string name="plavio_settings_autoplay_best_sub">Watch Now plays the best stream right away. Off: Watch Now opens the sources list.</string>
+    <string name="plavio_settings_autoplay_next">Autoplay next episode</string>
+    <string name="plavio_settings_autoplay_next_sub">When an episode ends, play the next one after a short countdown.</string>
+    <string name="plavio_settings_sub_lang1">Subtitle language 1</string>
+    <string name="plavio_settings_sub_lang2">Subtitle language 2</string>
+    <string name="plavio_settings_audio_lang">Preferred audio language</string>
+    <string name="plavio_settings_lang_none">None</string>
+    <string name="plavio_settings_playback">Playback</string>
+    <string name="plavio_settings_content">Content</string>
+    <string name="plavio_settings_help_about">Help &amp; About</string>
+    <string name="plavio_settings_backend_label">Player backend</string>
+    <string name="plavio_settings_skip_intro">Skip intro button</string>
+    <string name="plavio_settings_skip_intro_sub">Show a Skip button for intros, recaps and outros when the timing is known.</string>
+    <string name="plavio_settings_blur_unwatched">Blur unwatched episode pictures</string>
+    <string name="plavio_settings_auto_frame_rate">Auto frame rate</string>
+    <string name="plavio_settings_auto_frame_rate_sub">Matches the TV\'s refresh rate to the video while it plays (24p films at 24 Hz family rates), and restores it afterwards. The screen may blink for a moment when playback starts or stops.</string>
+    <string name="plavio_settings_preplay">PrePlay</string>
+    <string name="plavio_settings_preplay_sub">Finds streams in the background when a title page opens, and for the next episode while you watch — so Play starts right away. Off by default.</string>
+    <string name="plavio_settings_blur_unwatched_sub">Episode pictures stay blurred until you start the episode, so nothing gets spoiled.</string>
+    <string name="plavio_settings_crash_reports">Crash reports</string>
+    <string name="plavio_settings_crash_reports_sub">On by default. If the app crashes, an anonymous report is sent so the bug can be fixed — no personal data, no Google.</string>
+    <string name="plavio_sub_preferred">Preferred</string>
+    <string name="plavio_sub_pref_note">Applies from the next title.</string>
+    <string name="plavio_sub_fetch_online">Fetch subtitles online</string>
+    <string name="plavio_sub_searching">Searching…</string>
+    <string name="plavio_sub_none_found">No subtitles found for this title.</string>
+    <string name="plavio_sub_added">Added</string>
+    <string name="plavio_player_speed">Speed</string>
+    <string name="plavio_player_aspect">Aspect</string>
+    <string name="plavio_aspect_fit">Fit</string>
+    <string name="plavio_aspect_fill">Fill</string>
+    <string name="plavio_aspect_zoom">Zoom</string>
+    <string name="plavio_player_auto">Auto</string>
+    <string name="plavio_player_retry">Retry</string>
+    <string name="plavio_player_next_source">Next source</string>
+    <string name="plavio_player_safe_retry">Retrying with the safe player…</string>
+    <string name="plavio_player_retrying">Retrying this source…</string>
+    <string name="plavio_player_load_timeout">This stream did not load. Try another source.</string>
+    <string name="plavio_player_trying_next">Trying the next source…</string>
+    <string name="plavio_player_resume_from">Resume from %1$s?</string>
+    <string name="plavio_player_resume">Resume</string>
+    <string name="plavio_player_start_over">Start over</string>
+    <string name="plavio_player_live_badge">LIVE</string>
+    <string name="plavio_player_prev_channel">Previous channel</string>
+    <string name="plavio_player_next_channel">Next channel</string>
+    <string name="plavio_player_season">Season %1$d</string>
+    <string name="plavio_account_plavio_title">Superflix account</string>
+    <string name="plavio_account_not_configured">Accounts are not set up in this build.</string>
+    <string name="plavio_account_email_hint">Email</string>
+    <string name="plavio_account_password_hint">Password</string>
+    <string name="plavio_account_code_hint">Reset code from your email</string>
+    <string name="plavio_account_new_password_hint">New password</string>
+    <string name="plavio_account_sign_in">Sign in</string>
+    <string name="plavio_account_create">Create account</string>
+    <string name="plavio_account_forgot">Forgot password</string>
+    <string name="plavio_account_set_password">Set new password</string>
+    <string name="plavio_account_signed_in_as">Signed in as %1$s</string>
+    <string name="plavio_account_last_sync">Last sync: %1$s</string>
+    <string name="plavio_account_sign_out">Sign out</string>
+    <string name="plavio_account_working">Working…</string>
+    <string name="plavio_sync_now">Sync now</string>
+    <string name="plavio_account_sync_addons">Sync addons from account</string>
+    <string name="plavio_account_sync_hint">Backup, restore and sign out live in Sync &amp; backup.</string>
+    <string name="plavio_account_sync_needs_signin">Sign in with your Superflix account first — sync &amp; backup ride on it.</string>
+    <string name="plavio_account_auto_backup">Auto backup</string>
+    <string name="plavio_account_auto_backup_sub">Backs up to your Superflix account on its own, shortly after the app opens.</string>
+    <string name="plavio_downloads_auto_next">Auto-download next episode</string>
+    <string name="plavio_torbox_connect_code">Connect with code</string>
+    <string name="plavio_torbox_device_instructions">On your phone or computer, go to %1$s and enter this code:</string>
+    <string name="plavio_torbox_waiting">Waiting for approval…</string>
+    <string name="plavio_tray_account">Account</string>
+    <string name="plavio_tray_not_signed_in">Not signed in</string>
+    <string name="plavio_tray_sign_in_hint">Sign in or create account</string>
+    <string name="plavio_tray_signed_in">Signed in</string>
+    <string name="plavio_settings_anonymous_stats">Anonymous usage counting</string>
+    <string name="plavio_settings_anonymous_stats_sub">On by default. Counts installs and active users on Superflix\'s own server — a random ID only, no personal data, no Google.</string>
+    <string name="plavio_restore">Restore</string>
+
+    <string name="plavio_update_available_title">Update available</string>
+    <string name="plavio_update_available_text">V%1$s is ready to install.</string>
+    <string name="plavio_update_now">Update</string>
+    <string name="plavio_update_later">Later</string>
+    <string name="plavio_update_checking">Checking for updates…</string>
+    <string name="plavio_update_up_to_date">You\'re up to date.</string>
+    <string name="plavio_update_failed">Couldn\'t check for updates. Try again later.</string>
+    <string name="plavio_update_downloading">Downloading update…</string>
+    <string name="plavio_update_install_failed">The update couldn\'t be downloaded. Check your connection and tap Update to try again.</string>
+    <string name="plavio_update_launch_failed">The update didn\'t finish. Tap Update to try again — a completed download is kept, so a retry is quick.</string>
+    <string name="plavio_update_permission_needed">Android needs your OK to install updates. Allow installs from Superflix on the settings page that opened, come back, and tap Update again — the download is already saved.</string>
+
+    <string name="plavio_player_play">Play</string>
+    <string name="plavio_player_pause">Pause</string>
+    <string name="plavio_player_subtitles">Subtitles</string>
+    <string name="plavio_player_audio">Audio</string>
+    <string name="plavio_player_sources">Sources</string>
+    <string name="plavio_player_no_sources">No sources loaded for this title yet.</string>
+    <string name="plavio_player_reload_sources">Reload sources</string>
+    <string name="plavio_player_now_playing">Playing</string>
+    <string name="plavio_player_off">Off</string>
+    <string name="plavio_player_no_subtitles">No subtitles available</string>
+    <string name="plavio_player_no_audio">No audio tracks available</string>
+    <string name="plavio_player_track_unknown">Track %1$d</string>
+
+    <!-- v0.2.2 parity batch -->
+    <string name="plavio_settings_streams">Streams</string>
+    <string name="plavio_settings_per_source">Streams per source</string>
+    <string name="plavio_settings_quality_order">Quality order</string>
+    <string name="plavio_settings_autoplay_rule">Autoplay by rule</string>
+    <string name="plavio_settings_autoplay_rule_sub">Watch Now picks the stream matching your quality</string>
+    <string name="plavio_settings_autoplay_quality">Preferred quality</string>
+    <string name="plavio_settings_size_none">No limit</string>
+    <string name="plavio_settings_size_under">Under %1$d GB</string>
+    <string name="plavio_settings_badge_style">Badge style</string>
+    <string name="plavio_settings_badge_grouped">Grouped</string>
+    <string name="plavio_settings_badge_elite">Elite</string>
+    <string name="plavio_settings_badge_nard">Nard</string>
+    <string name="plavio_settings_badge_gold">Gold</string>
+    <string name="plavio_settings_badge_minimalist">Minimalist</string>
+    <string name="plavio_settings_badge_details">Badge details</string>
+    <string name="plavio_settings_badge_group_resolution">Resolution &amp; quality</string>
+    <string name="plavio_settings_badge_group_hdr">HDR</string>
+    <string name="plavio_settings_badge_group_audio">Audio</string>
+    <string name="plavio_settings_badge_group_languages">Languages</string>
+    <string name="plavio_settings_badge_group_source_codec">Source &amp; codec</string>
+    <string name="plavio_settings_badge_group_size">Size</string>
+    <string name="plavio_settings_episode_alerts">New episode alerts</string>
+    <string name="plavio_settings_episode_alerts_sub">Get alerted when a show you are watching releases a new episode</string>
+    <string name="plavio_settings_reduced_motion">Reduced motion</string>
+    <string name="plavio_settings_reduced_motion_sub">Pause decorative animations like the orbit loader and the startup build</string>
+    <string name="plavio_integrations_title">Connected services</string>
+    <string name="plavio_integrations_sub">Link a debrid service and torrent streams from addons resolve to direct links — TorBox first, then Real-Debrid, Premiumize, AllDebrid, Debrid-Link and Offcloud.</string>
+    <string name="plavio_integrations_torbox">TorBox</string>
+    <string name="plavio_integrations_realdebrid">Real-Debrid</string>
+    <string name="plavio_integrations_premiumize">Premiumize</string>
+    <string name="plavio_integrations_alldebrid">AllDebrid</string>
+    <string name="plavio_integrations_debridlink">Debrid-Link</string>
+    <string name="plavio_integrations_offcloud">Offcloud</string>
+    <string name="plavio_integrations_trakt">Trakt</string>
+    <string name="plavio_integrations_simkl">Simkl</string>
+    <string name="plavio_integrations_link_explainer">Linking works like the phone app: open the link on your phone or computer, approve Superflix, then paste the code you are given back here.</string>
+    <string name="plavio_integrations_link_open">Open this link and approve:</string>
+    <string name="plavio_integrations_link_code_hint">Tap OK to paste the code</string>
+    <string name="plavio_integrations_link_button">Link</string>
+    <string name="plavio_integrations_linked">Linked</string>
+    <string name="plavio_integrations_unlink">Unlink</string>
+    <string name="plavio_integrations_link_failed">That code didn\'t work. Check it and try again.</string>
+    <string name="plavio_integrations_not_linked">Not linked</string>
+    <string name="plavio_integrations_cancel">Cancel</string>
+    <string name="plavio_integrations_link_working">Linking…</string>
+    <string name="plavio_integrations_connected">API key saved</string>
+    <string name="plavio_integrations_not_connected">Not connected — paste your API key below</string>
+    <string name="plavio_integrations_key_hint">Tap OK to enter your API key</string>
+    <string name="plavio_integrations_save">Save</string>
+    <string name="plavio_integrations_remove">Remove</string>
+    <string name="plavio_integrations_saved">Saved</string>
+    <string name="plavio_home_catalogs_title">Home catalogs</string>
+    <string name="plavio_home_catalogs_sub">Choose which addons show their catalogs on Home, and arrange their order.</string>
+    <string name="plavio_home_catalogs_empty">No catalog addons yet — add one first, then arrange it here.</string>
+    <string name="plavio_home_catalogs_hidden">Hidden from Home</string>
+    <string name="plavio_home_catalogs_shown">Showing on Home</string>
+    <string name="plavio_home_catalogs_show">Show on Home</string>
+    <string name="plavio_home_new_episodes">New Episodes</string>
+    <string name="plavio_home_new_episode_label">New: S%1$d E%2$d</string>
+    <string name="plavio_notif_channel_episodes">New episodes</string>
+    <string name="plavio_notif_channel_episodes_desc">Alerts when a show you watch releases a new episode</string>
+    <string name="plavio_notif_new_episode_text">New episode %1$s is out</string>
+    <string name="plavio_notif_new_episode_text_titled">New episode %1$s — %2$s is out</string>
+    <string name="plavio_settings_look">TV look</string>
+    <string name="plavio_settings_look_full">Full glass</string>
+    <string name="plavio_settings_look_light">Light</string>
+
+    <!-- v0.3.26 batch -->
+    <string name="plavio_player_sleep">Sleep timer</string>
+    <string name="plavio_player_stats">Stats</string>
+    <string name="plavio_player_sleep_off">Off</string>
+    <string name="plavio_player_sleep_minutes">%1$d minutes</string>
+    <string name="plavio_player_sleep_episode_end">End of episode</string>
+    <string name="plavio_player_sleep_episode_short">Ep. end</string>
+    <string name="plavio_player_stage_finding">Finding streams…</string>
+    <string name="plavio_player_stage_picking">Picking best quality…</string>
+    <string name="plavio_player_stage_preparing">Loading…</string>
+    <string name="plavio_player_downloading_subtitle">Downloading subtitle…</string>
+    <string name="plavio_settings_audio_delay">Audio delay</string>
+    <string name="plavio_settings_audio_delay_sub">Shift the sound on this TV — later when the picture runs ahead of a soundbar or receiver, earlier when the sound does. Applies from the next play.</string>
+    <string name="plavio_settings_audio_delay_value">%1$d ms</string>
+    <string name="plavio_settings_stream_wait">Stream wait</string>
+    <string name="plavio_settings_stream_wait_sub">How long Superflix waits for addons and debrid answers before showing what it has.</string>
+    <string name="plavio_settings_stream_wait_default">Default</string>
+    <string name="plavio_settings_stream_wait_seconds">%1$d seconds</string>
+    <string name="plavio_detail_play_from_beginning">Play from beginning</string>
+    <string name="plavio_detail_remove_continue">Remove from Continue Watching</string>
+    <string name="plavio_detail_mark_watched">Mark as watched</string>
+    <string name="plavio_episode_menu_unmark_header">Watched</string>
+    <string name="plavio_episode_menu_mark_this">Mark this episode</string>
+    <string name="plavio_episode_menu_unmark_this">Unmark this episode</string>
+    <string name="plavio_episode_menu_mark_up_to_here">Mark up to here (%1$d episodes)</string>
+    <string name="plavio_episode_menu_unmark_up_to_here">Unmark up to here (%1$d episodes)</string>
+    <string name="plavio_episode_menu_mark_whole_season">Mark whole season (%1$d episodes)</string>
+    <string name="plavio_episode_menu_unmark_whole_season">Unmark whole season (%1$d episodes)</string>
+    <string name="plavio_episode_menu_sources">Sources for this episode</string>
+    <string name="plavio_live_favourites">Favourites</string>
+    <string name="plavio_live_favourite">Favourite</string>
+    <string name="plavio_live_favourited">Favourited</string>
+    <string name="plavio_live_no_favourites">No favourite channels yet. Focus a channel and tap Favourite up top to pin it here.</string>
+    <string name="plavio_downloads_wifi_only">Wi-Fi only downloads</string>
+    <string name="plavio_downloads_wifi_only_sub">Downloads queue but do not transfer while the TV is not on Wi-Fi or Ethernet.</string>
+    <string name="plavio_downloads_default_quality">Default download quality</string>
+    <string name="plavio_downloads_default_quality_sub">Used when a download starts on its own — a whole season, or the next episode. A stream you pick yourself always downloads as picked.</string>
+    <string name="plavio_downloads_quality_auto">Auto (best)</string>
+    <string name="plavio_downloads_storage">Download storage</string>
+    <string name="plavio_downloads_storage_sub">New downloads go here. Downloads you already have stay where they are.</string>
+    <string name="plavio_search_recent">Recent searches</string>
+    <string name="plavio_search_clear_all">Clear all</string>
+    <string name="plavio_addons_health_ok">Working</string>
+    <string name="plavio_addons_health_failed">Not answering</string>
+    <string name="plavio_addons_health_no_results">Answered, no results</string>
+    <string name="plavio_addons_health_unknown">Not checked yet</string>
+    <string name="plavio_streams_none_failed">Couldn\'t reach: %1$s</string>
+    <string name="plavio_streams_none_empty">No streams from: %1$s</string>
+    <string name="plavio_whats_new_title">What\'s New</string>
+    <string name="plavio_whats_new_version">Superflix v%1$s</string>
+    <string name="plavio_whats_new_ok">Got it</string>
+    <string name="plavio_announcement_ok">Got it</string>
+    <string name="plavio_fusion_title">Fusion style badges</string>
+    <string name="plavio_fusion_sub">Your own badge packs dress the stream cards — add one by link or paste its Fusion JSON. Up to 3 sources: the first source that has a badge wins, then the built-in style you picked above.</string>
+    <string name="plavio_fusion_empty">No Fusion sources yet.</string>
+    <string name="plavio_fusion_count">%1$d badges · %2$d groups</string>
+    <string name="plavio_fusion_update">Update</string>
+    <string name="plavio_fusion_delete">Delete</string>
+    <string name="plavio_fusion_link_hint">Paste a badge pack link</string>
+    <string name="plavio_fusion_add_link">Add link</string>
+    <string name="plavio_fusion_paste_hint">Paste Fusion JSON</string>
+    <string name="plavio_fusion_add_paste">Add pasted JSON</string>
+    <string name="plavio_fusion_working">Working…</string>
+    <string name="plavio_fusion_added">Added %1$s</string>
+    <string name="plavio_fusion_updated">Updated %1$s</string>
+    <string name="plavio_fusion_failed">That didn\'t work: %1$s</string>
+    <string name="plavio_detail_download_season">Download season</string>
+    <string name="plavio_detail_lists">Lists</string>
+    <string name="plavio_lists_title">Lists</string>
+    <string name="plavio_lists_empty">No lists yet — create one below, then add titles to it from any detail page.</string>
+    <string name="plavio_lists_new_name_hint">New list name</string>
+    <string name="plavio_lists_create">Create list</string>
+    <string name="plavio_lists_rename_hint">List name</string>
+    <string name="plavio_lists_rename">Rename</string>
+    <string name="plavio_lists_delete">Delete</string>
+    <string name="plavio_lists_save">Save</string>
+    <string name="plavio_lists_delete_title">Delete this list?</string>
+    <string name="plavio_lists_delete_message">“%1$s” and the titles in it will be removed here, and on your other devices after the next sync.</string>
+    <string name="plavio_actor_follow">Follow</string>
+    <string name="plavio_actor_following">Following</string>
+    <string name="plavio_home_new_from_people">New from your people</string>
+    <string name="plavio_search_suggestions">Suggestions</string>
+    <string name="plavio_search_no_filter_matches">No titles match those filters.</string>
+    <string name="plavio_live_hide">Hide channel</string>
+    <string name="plavio_live_hidden">Hidden</string>
+    <string name="plavio_live_unhide">Unhide channel</string>
+    <string name="plavio_live_no_hidden">No hidden channels.</string>
+    <string name="plavio_settings_text_size">Text size</string>
+    <string name="plavio_settings_text_standard">Standard</string>
+    <string name="plavio_settings_text_large">Large</string>
+    <string name="plavio_settings_text_extra">Extra large</string>
+    <string name="plavio_settings_text_size_sub">Scales the text across the app. Standard is how Superflix ships today.</string>
+    <string name="plavio_settings_idle_screen">Idle screen</string>
+    <string name="plavio_settings_idle_screen_sub">After this long with no remote press, browsing rests on a simple clock screen. Any press brings you straight back. Never during playback.</string>
+    <string name="plavio_settings_idle_off">Off</string>
+</resources>
