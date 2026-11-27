@@ -16,6 +16,7 @@ dependencyResolutionManagement {
     repositories {
         google()
         mavenCentral()
+        maven("https://jitpack.io")
         @Suppress("ktlint:standard:property-naming")
         val WholphinExtensionsUsername: String? by settings
         if (!WholphinExtensionsUsername.isNullOrBlank()) {
