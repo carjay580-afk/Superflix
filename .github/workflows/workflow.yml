@@ -33,6 +33,16 @@ jobs:
     steps:
       - name: Check out
         uses: actions/checkout@v4
+        with:
+          # Full history + tags: tv/app/build.gradle.kts shells out to
+          # `git tag --list` / `git describe` at configuration time.
+          fetch-depth: 0
+
+      # The TV build script runs git at configuration time; without this,
+      # git aborts with "detected dubious ownership" (exit 128) because
+      # checkout's own safe.directory entry lives in a temporary HOME.
+      - name: Mark workspace as a safe git directory
+        run: git config --global --add safe.directory "$GITHUB_WORKSPACE"
 
       - name: Set up JDK 17
         uses: actions/setup-java@v4
